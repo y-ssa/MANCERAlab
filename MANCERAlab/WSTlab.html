@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset=UTF-8>
+	<meta name="viewport" content="width=device-width">
+	<title>Pizza Order Form</title>
+	<link rel="stylesheet" href="labstyle.css">
+</head>
+
+<body>
+<div>
+	<p>Order Form</p>
+</div>
+
+<div class=container>
+	<h1 style="background-image: img src="banner.jpg">PIZZA by the SLICE</h1>
+	<p>The pizza-way to bring people together</p>
+
+<div class="row">
+<div class="column-left">
+	<h1>OUR HISTORY</h1>
+	<p>PIZZA by the SLICE started as a small dream back in 2000. It was founded by three people who just wanted to share their love for good pizza. Started in a tiny kitchen with only a single oven and a handful of recipes, it has grown into people's favorite spot over the years. You'll still find the same fresh ingredients and the same passion that was there on the very first day. Because every pizza is a way to bring people together.
+
+<br><br>
+
+	<h1>CONTACT US</h1>
+	<p>Feel free to contact us for orders and reservations.</p>
+	<p><strong>Address<strong>112 Third Laboratory, WeST City</p>
+	<p><strong>Phone<strong>+639123456789</p>
+	<p><strong>Email<strong>bsit2b@bicol-u.edu.ph</p>
+
+<br><br>
+
+	<h1>THE PIZZA MAKERS</h1>
+	<p>Jessa Mae Mancera</p>
+	<p>Mark Louie Morales</p>
+	<p>Lawrence Johnkiel Taronga</p>
+</div>
+<div class="column-right">
+
+<form>
+<legend>PERSONAL DETAILS</legend>
+
+	<label for="fname">Full Name:</label><br>
+	<input type="text" id="fname" name="fname"><br>
+	<label for="email">Email:</label><br>
+	<input type="text" id="email" name="email"><br>
+	<label for="pnumber">Phone Number:</label><br>
+	<input type="text" id="pnumber" name="pnumber"><br>
+	<label for="age">Age:</label><br>
+	<input type="text" id="age" name="age"><br>
+
+<legend>PIZZA SIZE</legend>
+
+	<input type="radio" id="small" name="small" value="Small">
+	<label for="small">Small</label><br>
+	<input type="radio" id="medium" name="medium" value="Medium">
+	<label for="medium">Medium</label><br>
+	<input type="radio" id="large" name="large" value="large">
+	<label for="large">Large</label><br>
+	<input type="radio" id="xlarge" name="xlarge" value="Xlarge">
+	<label for="xlarge">Extra Large</label><br>
+
+<legend>CRUST TYPE</legend><br>
+
+	<label for="crust_type">--Choose a crust--</label>
+	<select name="crust" id="crust_type">
+	<option value="thin">Thin</option>
+	<option value="thick">Thick</option>
+	<option value="stuffed">Stuffed</option>
+	<option value="gluten_free">Gluten-free</option><br>
+
+<legend>PIZZA SAUCE</legend><br>
+
+	<label for="pizza_sauce>--Choose your pizza sauce--</label>
+	<option value="tomato">Tomato</option>
+	<option value="garlic_white">Garlic White</option>
+	<option value="pesto">Pesto</option>
+	<option value="barbeque">Barbeque</option>
+
+<legend>PIZZA TOPPINGS</legend><br>
+
+	<input type="checkbox" id="cheese" name="cheese" value="cheese" required>
+	<label for="cheese">Cheese (Always included)</label><br>
+
+</div>
